@@ -1,0 +1,37 @@
+.panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1rem 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: var(--shadow);
+}
+
+@media (min-width: 600px) {
+  .panel {
+    padding: 1.25rem 1.25rem 1.5rem;
+  }
+}
+
+.viewer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.title {
+  font-size: 1rem;
+  margin: 0 0 0.75rem;
+}
+
+.viewerTitle {
+  margin: 0;
+}
+
+.viewerHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}

@@ -1,0 +1,51 @@
+.root {
+  width: 100%;
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 2.5rem;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+@media (min-width: 600px) {
+  .root {
+    padding: 2rem 1.5rem 3rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .root {
+    max-width: 52rem;
+  }
+}
+
+.header {
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 600px) {
+  .title {
+    font-size: 1.75rem;
+  }
+}
+
+.lede {
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.footer {
+  margin-top: 1.5rem;
+  font-size: 0.8rem;
+}
+
+.footer code {
+  font-size: 0.85em;
+}
